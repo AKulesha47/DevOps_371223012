@@ -24,3 +24,12 @@ venv/
 
 # MkDocs build output
 site/
+
+# Terraform
+.terraform/
+*.tfstate*
+
+# Local cloud test files
+cloud/lambda/fn.zip
+cloud/hi.txt
+out.json
